@@ -1,4 +1,4 @@
-![Div-Purple : apprendre la tech en la reconstruisant, brique par brique](banner.png)
+![Div-Purple : apprendre la tech en la reconstruisant, pas à pas](banner.png)
 
 **Div-Purple** est une chaîne YouTube francophone sur la tech et l'IA.
 
